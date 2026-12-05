@@ -22,12 +22,12 @@ At the core, I'm a problem-solver. I like to identify exact issues and coming up
 
 ## Resume
 
-[Game Development Resume - Jorge Pagán](https://github.comResumes/Game-Development/General/Jorge-Pagan-Resume.pdf) | *Last Updated: 12/5/2026*
+[Game Development Resume - Jorge Pagán](https://github.com/Resumes/Game-Development/General/Jorge-Pagan-Resume.pdf) | *Last Updated: 12/5/2026*
 
 ## Contact
 
 * [LinkedIn](https://linkedin.com/in/pagan-jorge)
-* [Email](jpaganbaez@student.fullsail.edu)
+* [Email](mailto:jpaganbaez@student.fullsail.edu)
 
 ## Featured Projects
 
